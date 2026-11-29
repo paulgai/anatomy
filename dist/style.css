@@ -10,8 +10,8 @@ button:hover:not(:disabled),button[aria-pressed=true]{border-color:var(--accent)
 button:disabled{opacity:.45;cursor:default}
 a{color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:5px clamp(12px,3vw,36px);border-bottom:1px solid var(--line)}
-.top-actions{display:flex;align-items:center;gap:6px;flex:none}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:5px clamp(12px,3vw,36px);border-bottom:1px solid var(--line)}
+.top-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end;margin-left:auto}
 #fullscreen{display:grid;place-items:center;width:36px;height:36px;padding:0;line-height:1}
 #fullscreen span{font-size:21px}
 .brand{display:flex;align-items:center;gap:12px}
@@ -20,8 +20,7 @@ h1{font-size:clamp(17px,2.3vw,23px);line-height:1.2;letter-spacing:-.035em}
 h1 b{color:var(--accent)}
 .brand p,.gesture{font-size:12px;color:var(--quiet)}
 .layout{display:grid;grid-template-columns:minmax(210px,248px) minmax(0,1fr) minmax(190px,260px);gap:12px;padding:12px;min-height:max(570px,calc(100dvh - 81px));max-width:1600px;margin:auto}
-.copyright{min-height:25px;padding:2px 12px 6px;max-width:1600px;margin:auto;text-align:right;color:var(--quiet);font-size:11px}
-.copyright small{font-size:inherit}
+.copyright{margin-right:8px;color:#c8d6df;font-size:12px;font-weight:600}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:auto}
 .panel-top{padding:15px;display:grid;gap:6px}
 .panel-top label,.opacity label,.organ-search label{font-size:13px;font-weight:650}
